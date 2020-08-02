@@ -62,3 +62,51 @@
 ![localhost_3000_ (15)](https://user-images.githubusercontent.com/102141/89123642-bd23a900-d4c8-11ea-9ab2-9c1420cf4488.png)
 
 ### Zone file generator
+
+![localhost_3000_dns_external_zone-file](https://user-images.githubusercontent.com/102141/89123693-2efbf280-d4c9-11ea-9cec-60f2be9cf792.png)
+
+## Mail 
+
+### Instructions
+
+![localhost_3000_mail_instructions](https://user-images.githubusercontent.com/102141/89123713-581c8300-d4c9-11ea-85f4-069434bec107.png)
+
+### List
+
+<img width="1390" alt="Screenshot 2020-08-02 at 14 07 34" src="https://user-images.githubusercontent.com/102141/89123735-8b5f1200-d4c9-11ea-9ea8-091fcc1b6272.png">
+
+#### Set password
+
+![localhost_3000_mail_instructions (3)](https://user-images.githubusercontent.com/102141/89123744-a3369600-d4c9-11ea-8899-ed5ec99a8200.png)
+
+### Add user
+
+![localhost_3000_mail_instructions (4)](https://user-images.githubusercontent.com/102141/89123752-b2b5df00-d4c9-11ea-80b7-41ebd2f08295.png)
+
+## Aliases
+
+### List
+
+<img width="1388" alt="Screenshot 2020-08-02 at 14 09 27" src="https://user-images.githubusercontent.com/102141/89123769-d2e59e00-d4c9-11ea-9418-4fdff65b5f23.png">
+
+#### Update alias
+
+![localhost_3000_mail_instructions (6)](https://user-images.githubusercontent.com/102141/89123790-fe688880-d4c9-11ea-8b93-608bd39e14fb.png)
+
+### Add alias
+
+![localhost_3000_mail_instructions (5)](https://user-images.githubusercontent.com/102141/89123779-e7c23180-d4c9-11ea-89a3-9fe8a2376ea8.png)
+
+## Contacts/Calendar sync guide
+
+![localhost_3000_mail_instructions (7)](https://user-images.githubusercontent.com/102141/89123800-10e2c200-d4ca-11ea-82bb-5a18a6b76567.png)
+
+## Static web hosting
+
+### List
+
+<img width="1392" alt="Screenshot 2020-08-02 at 14 12 22" src="https://user-images.githubusercontent.com/102141/89123818-38398f00-d4ca-11ea-9349-87f6f3dcc11e.png">
+
+### Uploading instructions
+
+![localhost_3000_mail_instructions (8)](https://user-images.githubusercontent.com/102141/89123847-599a7b00-d4ca-11ea-98f1-55cef71aa736.png)
