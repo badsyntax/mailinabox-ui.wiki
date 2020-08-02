@@ -67,7 +67,7 @@
 
 ## Mail 
 
-### Instructions
+### Instructions
 
 ![localhost_3000_mail_instructions](https://user-images.githubusercontent.com/102141/89123713-581c8300-d4c9-11ea-85f4-069434bec107.png)
 
@@ -103,7 +103,7 @@
 
 ## Static web hosting
 
-### List
+### List
 
 <img width="1392" alt="Screenshot 2020-08-02 at 14 12 22" src="https://user-images.githubusercontent.com/102141/89123818-38398f00-d4ca-11ea-9349-87f6f3dcc11e.png">
 
