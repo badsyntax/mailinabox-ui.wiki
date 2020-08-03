@@ -1,3 +1,36 @@
+- [Login](#login)
+  - [Default](#default)
+  - [With error state](#with-error-state)
+- [System Status Checks](#system-status-checks)
+  - [Loading state](#loading-state)
+  - [Default](#default-1)
+- [Certificates](#certificates)
+  - [List](#list)
+  - [Install](#install)
+- [Backups](#backups)
+  - [List](#list-1)
+  - [Configure](#configure)
+- [Custom DNS](#custom-dns)
+  - [List](#list-2)
+  - [Add custom record](#add-custom-record)
+  - [Secondary nameserver](#secondary-nameserver)
+- [External DNS](#external-dns)
+  - [List](#list-3)
+  - [Zone file generator](#zone-file-generator)
+- [Mail](#mail)
+  - [Instructions](#instructions)
+  - [List](#list-4)
+    - [Set password](#set-password)
+  - [Add user](#add-user)
+- [Aliases](#aliases)
+  - [List](#list-5)
+    - [Update alias](#update-alias)
+  - [Add alias](#add-alias)
+- [Contacts/Calendar sync guide](#contactscalendar-sync-guide)
+- [Static web hosting](#static-web-hosting)
+  - [List](#list-6)
+  - [Uploading instructions](#uploading-instructions)
+
 ## Login
 
 ### Default
@@ -38,7 +71,6 @@
 
 ![localhost_3000_ (8)](https://user-images.githubusercontent.com/102141/89123531-00314c80-d4c8-11ea-8d53-cbca18b7b156.png)
 
-
 ## Custom DNS
 
 ### List
@@ -65,7 +97,7 @@
 
 ![localhost_3000_dns_external_zone-file](https://user-images.githubusercontent.com/102141/89123693-2efbf280-d4c9-11ea-9cec-60f2be9cf792.png)
 
-## Mail 
+## Mail
 
 ### Instructions
 
